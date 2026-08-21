@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Changed ACP prompt requests to resolve only after all causally admitted subagent and parent work has settled.
+
 ## [0.7.4] - 2026-08-19
 
 - Fixed model searches ranking stronger matches ahead of weaker signed-in matches while preferring signed-in providers for equivalent results ([#539](https://github.com/PrimeIntellect-ai/prime-agent/pull/539) by [@eliebak](https://github.com/eliebak)).
